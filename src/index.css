@@ -14,8 +14,12 @@ body,
 
 body {
   margin: 0;
-  font-family: "Segoe UI", "SF Pro Display", "Inter", sans-serif;
+  font-family: Inter, "Segoe UI Variable", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   background: #020617;
+  font-feature-settings: "cv02", "cv03", "cv04", "kern";
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 .shell-transition,
